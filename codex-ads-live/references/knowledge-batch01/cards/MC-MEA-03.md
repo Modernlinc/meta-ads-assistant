@@ -1,8 +1,8 @@
 # IA 优化设置的受控比较
 
-MC-MEA-03 · 2026-11-27.1
+MC-MEA-03 · 2026-11-29.1
 
-作者或归属 启发：CTC / Tony Chopp / McCay Rasmussen；证据限制与流程为 MODERNLINC 设计。来源 YT-aR1yByVO3ac，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 N（YT-aR1yByVO3ac）。见[来源登记](../sources.json)。
 
 ## 原问题
 

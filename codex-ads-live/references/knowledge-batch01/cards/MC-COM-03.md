@@ -1,8 +1,8 @@
 # 订阅回款情景与预算约束
 
-MC-COM-03 · 2026-11-27.1
+MC-COM-03 · 2026-11-29.1
 
-作者或归属 启发：Zach Stuck（MarsMen）在 Scalability School 的经营讨论；模型为 MODERNLINC 设计。来源 YT-o9jxZGLm3Qs，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 S（YT-o9jxZGLm3Qs）。见[来源登记](../sources.json)。
 
 ## 原问题
 

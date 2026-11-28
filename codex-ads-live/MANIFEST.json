@@ -236,8 +236,8 @@
     },
     {
       "path": "references/DISTRIBUTION_NOTICES.md",
-      "bytes": 3682,
-      "sha256": "8ad2cf534ada6c2fa70b7ee9fec7c3b59eb40cd08f61d1afb75dd620fd2605b4"
+      "bytes": 3714,
+      "sha256": "3cb7a9d321055c73a1cfa2b36fa4ac379ab14b4156992054651bc1efaa469aea"
     },
     {
       "path": "references/FIRST_LAUNCH_CUSTOMER.md",
@@ -316,143 +316,143 @@
     },
     {
       "path": "references/knowledge-batch01/NOTICE.md",
-      "bytes": 518,
-      "sha256": "1ac6a170caf0467c631f09b91147d5f13a65cfda0f67874f3b5198df333dd503"
+      "bytes": 398,
+      "sha256": "081dc52a8d0ec361edc0a0679355022125cdc83838d1fed2dde4ed9f4a58130b"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-AUT-01.md",
-      "bytes": 3583,
-      "sha256": "d5c23a9fff56566d4a9547d0b5eb36e5dd2ed324348401aa24df7cac5d720622"
+      "bytes": 3603,
+      "sha256": "34a0cb3e08c07e9eebb71e528415079750c38392d3375e50f7c7977eef2724f5"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-AUT-02.md",
-      "bytes": 3936,
-      "sha256": "0a0f6a6c29428202af86da1dbc17b3f56ccf00476991e77b7c657eff30a10bdf"
+      "bytes": 3956,
+      "sha256": "c06e8f08de8ed793f851f56d1c63e8642294280ee269f5e77da844688ea413aa"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-COM-01.md",
-      "bytes": 4512,
-      "sha256": "bd865b1fa01dfdea4e578f2cfb2cb6ab9a27a0a76bacb308f44e4f4855c79d58"
+      "bytes": 4472,
+      "sha256": "8d4439d123edecca246eeaf74c2f37c1c048033b975e254ed11838b8e0361947"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-COM-02.md",
-      "bytes": 4227,
-      "sha256": "df896cae54a09c8dc35331de1e2c5ab06000e94b73bcc8a3628d84d605015974"
+      "bytes": 4190,
+      "sha256": "ab0acf4f4ec4e03696df1111b0c8eed4643548cc6df18ef1b5b888324755f85b"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-COM-03.md",
-      "bytes": 4266,
-      "sha256": "f84c1cffe76f236558790d88e5e97a4f4fb2e55d74698ef7d15c4db942858db2"
+      "bytes": 4195,
+      "sha256": "339eb5bc32b4273355bf8954051a1f6d2aad71b4e8ef1ef7ffd85eb647fd6b81"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-01.md",
-      "bytes": 5525,
-      "sha256": "a749bd0c2d4e21553f2d35e5f9c93872fceb8b329b8345e63fc08e9f52642196"
+      "bytes": 5540,
+      "sha256": "390354dbb36c82121f31f6f2e71aca5cb407f1087a013786c79f842049f3b85f"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-02.md",
-      "bytes": 5462,
-      "sha256": "4754da911b86ead65443527cf2d9d6d16da03a4c01da07281db557e1b136b0d2"
+      "bytes": 5440,
+      "sha256": "16353be381c381c2437c94fcf192d085f28d1ca7d688c984d8018b6f4deda3ce"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-03.md",
-      "bytes": 6165,
-      "sha256": "d0c9d7f7b819b051b1c22431603df653b9e52494f6d8d9102d7ef5b9843bf17e"
+      "bytes": 6170,
+      "sha256": "7d254b4747234bf91c7641a718b012af9ebdd4a53244cff1850be177cf93c469"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-04.md",
-      "bytes": 5856,
-      "sha256": "cea3640730b9bd73844e87eab2fa38db2ff62ab98facbcd773a0629eabc81587"
+      "bytes": 5873,
+      "sha256": "e67cd7e0b5e60c24c10b5ef39ef7e1466ba1a5046bc786c0c75e1a632682d14d"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-05.md",
-      "bytes": 5372,
-      "sha256": "b97e34ea132f650ab813b6f8c70a89732cec9da8cb83febc71be2d7349bc59c3"
+      "bytes": 5370,
+      "sha256": "1bad3ccf8177c8fcec24708e897c9e5207c9effeb8bc8539f27276b698eb1a4c"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-06.md",
-      "bytes": 5407,
-      "sha256": "70275d2d4d623648be11144794748e7b7dcbdadabeaf4f148a3fd76eaf414b07"
+      "bytes": 5414,
+      "sha256": "4f75627a0785d3bb5b5f61b4132c0adb61325b4f1504e9f4c995ce9b2b7b9485"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-07.md",
-      "bytes": 5996,
-      "sha256": "352b5a751ede8078bd7117c2433f0c955e546a4078d58f6845ac30f3f3066b24"
+      "bytes": 5997,
+      "sha256": "8dcbecc21fe195d09e8a7715d09c8c4f7072fa7c7d46b518259463095985930e"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-CRE-08.md",
-      "bytes": 5511,
-      "sha256": "80c94911aba244ee600ef3f8fc80bf62d23cfe599fd759622a15cbc6a422f410"
+      "bytes": 5535,
+      "sha256": "c8c9dc1fc3bec34dd96a7918cbf7d26d60451612cab49c3b1b1f2f6ec994ee64"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-MEA-01.md",
-      "bytes": 3922,
-      "sha256": "b6b60c402744b781d2b8238b7f09e53adaad4d9a88ec43ff40f3486ada8db66a"
+      "bytes": 3888,
+      "sha256": "318219e0a8b1e0319e633983a47442780db68bf9edc083b8148979df53a91331"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-MEA-02.md",
-      "bytes": 4554,
-      "sha256": "ca5d55c3cb595365e61af49eb31cd66d1587e5f7e10a6c23e7416108a29ce0ea"
+      "bytes": 4513,
+      "sha256": "5f0eed19789fe6c2006513086b3efe8b8585510da01d5c5ef497cf8b74581824"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-MEA-03.md",
-      "bytes": 4041,
-      "sha256": "fed48ecbd727622911161c00eb99b5a72a06c592634e93eb048fc85ae30a914d"
+      "bytes": 3982,
+      "sha256": "8917dc1d027af49afbd4cc9b95687bf1226c624f394d273e8cf1ad389395a359"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-MEA-04.md",
-      "bytes": 4212,
-      "sha256": "7d08ea075d878eefbb194d972de09d3fac37a28675cd1e5bad9a7bfa3ef8c933"
+      "bytes": 4171,
+      "sha256": "7e834716848bd597968c17cd0ff53e5a3dbc3e49068ac035a6c176c72f6064bd"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-MEA-05.md",
-      "bytes": 4060,
-      "sha256": "53b16b09fe438be08ccedc05ee43dfb76c1dd7b91c497ecf2f260b314c3610a2"
+      "bytes": 4011,
+      "sha256": "9b5f80773591461f4a6341c1cfb44ccb20d2100cc6f4bf008206b7846a602ec6"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-STR-01.md",
-      "bytes": 5577,
-      "sha256": "3206060ebfccac24f3387030664f0d337d44545cdb5548b218af616611dc46f0"
+      "bytes": 5570,
+      "sha256": "8eec8075830aa848fbc5854bb926f20c4a47c20bd2d49d8b36eecd6b5b60ced3"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-STR-02.md",
-      "bytes": 5624,
-      "sha256": "b275ab2883a3242fa22191ebb1d2f6c75fc22815255309699010e519c835d460"
+      "bytes": 5639,
+      "sha256": "c907c0d86391d7803a55ff085cac864468d780706625348becadba16aab607e3"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-STR-03.md",
-      "bytes": 5974,
-      "sha256": "de4d98b6278136c1456f8eed9b33c8fab3261adc9d1a38a490a910c5ad4686d9"
+      "bytes": 5984,
+      "sha256": "6c4dafa486659505766636b0abeda43a183ada4ef6ca5aeed22cf48ce00a75e0"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-STR-04.md",
-      "bytes": 6067,
-      "sha256": "a8e791bc3de8f49561456aec0611f88b23ce091e054c070f2c0519c3060d0130"
+      "bytes": 6084,
+      "sha256": "10effe9948e0e5baed4fed41cee98a89b02ba6638d272da1bd1bc1423b68c0aa"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-STR-05.md",
-      "bytes": 5391,
-      "sha256": "1f527edbc357d8af6af6e246aedcc2c217c2a6e9322c25e965a123ee0f1a2621"
+      "bytes": 5390,
+      "sha256": "1954e0da8cf9fa43076da4792c50d46190bf3bf83df6aef9aa073d672b0fb250"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-TRK-01.md",
-      "bytes": 4984,
-      "sha256": "d42aa813976bda8b2e0161d00968e242c0dba629066af6ef31b386f7229c5f72"
+      "bytes": 4927,
+      "sha256": "4827b8059b2732a2605f72ca5a67ecebcd27aac9a21f1b81345a81d052b693fe"
     },
     {
       "path": "references/knowledge-batch01/cards/MC-TRK-02.md",
-      "bytes": 6040,
-      "sha256": "f60c3351208a4f3c715ba56fb07dca818343360ff984fc75e7e5f6f45d646505"
+      "bytes": 5953,
+      "sha256": "3acae375ce5b2c2dc5b3228369ba49bc7b50889e0b77e538a0b3ca2b552f30ed"
     },
     {
       "path": "references/knowledge-batch01/catalog.json",
-      "bytes": 29585,
-      "sha256": "dab9c3da636ac7876efd50f8a62824d570fc6f2a4f9ce2c0f4ef35efe9b22675"
+      "bytes": 28603,
+      "sha256": "1161b2f2dbc5e17672c94b9a10f1be3bdeec3e4c2c2579ca173f16498fdde543"
     },
     {
       "path": "references/knowledge-batch01/sources.json",
-      "bytes": 45383,
-      "sha256": "c7a415605269fbfed45b883e75746103d367666f598211aee0326f8c976f879d"
+      "bytes": 45062,
+      "sha256": "7b5ae86d99644180b2856406112b36c4b21cbe833b988ffb440a577d8f4acb2a"
     },
     {
       "path": "references/method-bundles-lock.json",
@@ -466,8 +466,8 @@
     },
     {
       "path": "references/operator-knowledge.json",
-      "bytes": 162601,
-      "sha256": "ec25cba4b14c60c06a2fa240f2068c723561e164ca40c35c53f60dcf7b6c6864"
+      "bytes": 162564,
+      "sha256": "c90567fa51cd48354e7c8dfcbe71b8579d2aaefd32505fd978306d7a46d329a9"
     },
     {
       "path": "references/skill-lock.json",

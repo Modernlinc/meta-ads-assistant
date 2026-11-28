@@ -1,8 +1,8 @@
 # 增量实验适配与功效审查
 
-MC-MEA-02 · 2026-11-27.1
+MC-MEA-02 · 2026-11-29.1
 
-作者或归属 启发：Michael Kaminsky / Recast；选择框架为 MODERNLINC 设计。来源 YT-XhMbeN7cH34，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 L（YT-XhMbeN7cH34）。见[来源登记](../sources.json)。
 
 ## 原问题
 

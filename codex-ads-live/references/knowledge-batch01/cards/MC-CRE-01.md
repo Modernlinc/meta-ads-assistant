@@ -1,8 +1,8 @@
-# Jared：画像 × 购买角度 × 创意类型的批次探索
+# 画像 × 购买角度 × 创意类型的批次探索
 
-MC-CRE-01 · 2026-11-27.1
+MC-CRE-01 · 2026-11-29.1
 
-作者或归属 Jared Robinson。来源 YT-_-y0NZ30VKE，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 M（YT-_-y0NZ30VKE）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -124,7 +124,7 @@ MC-CRE-01 · 2026-11-27.1
   },
   {
     "method_id": "MC-CRE-04",
-    "difference": "Jared 先扩展概念和格式，Ben 保留细微表达的受控比较。"
+    "difference": "来源 M 先扩展概念和格式，来源 T 保留细微表达的受控比较。"
   }
 ]
 ```

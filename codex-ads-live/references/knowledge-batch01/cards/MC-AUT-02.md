@@ -1,8 +1,8 @@
 # 以行级素材契约组织批量建广告和回读验收
 
-MC-AUT-02 · 2026-11-27.1
+MC-AUT-02 · 2026-11-29.1
 
-作者或归属 Markifact。来源 YT-BEwgfL-jCSM，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 D（YT-BEwgfL-jCSM）。见[来源登记](../sources.json)。
 
 ## 原问题
 

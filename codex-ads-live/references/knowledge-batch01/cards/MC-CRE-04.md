@@ -1,8 +1,8 @@
-# Ben Heath：把概念探索与相似素材的细节实验分开
+# 把概念探索与相似素材的细节实验分开
 
-MC-CRE-04 · 2026-11-27.1
+MC-CRE-04 · 2026-11-29.1
 
-作者或归属 Ben Heath。来源 YT-onFwSud9C2Y，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 T（YT-onFwSud9C2Y）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -121,7 +121,7 @@ MC-CRE-04 · 2026-11-27.1
 [
   {
     "method_id": "MC-CRE-08",
-    "difference": "Dara 的批次多样性解决概念探索，Ben 的同主体 Hook 实验解决细节比较。"
+    "difference": "来源 I 的批次多样性解决概念探索，来源 T 的同主体 Hook 实验解决细节比较。"
   },
   {
     "method_id": "MC-CRE-03",

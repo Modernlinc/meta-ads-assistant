@@ -8,7 +8,7 @@
   "claims": [
     {
       "id": "K-V0258",
-      "author": "Sabri Suby",
+      "author": "来源 BY",
       "video_id": "u57s5wmdl5s",
       "topics": [
         "strategy"
@@ -28,7 +28,7 @@
     },
     {
       "id": "K-V0268",
-      "author": "Davie Fogarty",
+      "author": "来源 BT",
       "video_id": "h839wnSKZXs",
       "topics": [
         "strategy",
@@ -49,7 +49,7 @@
     },
     {
       "id": "K-V0097",
-      "author": "Ben Heath",
+      "author": "来源 AX",
       "video_id": "8dJxOaZrK1M",
       "topics": [
         "strategy",
@@ -70,7 +70,7 @@
     },
     {
       "id": "K-V0164",
-      "author": "Dara Denney",
+      "author": "来源 AW",
       "video_id": "7knQyPYLmfo",
       "topics": [
         "strategy",
@@ -91,7 +91,7 @@
     },
     {
       "id": "K-V0392",
-      "author": "Barry Hott",
+      "author": "来源 BE",
       "video_id": "Hh4zkUdRVzg",
       "topics": [
         "creative",
@@ -112,7 +112,7 @@
     },
     {
       "id": "K-V0431",
-      "author": "DAOJIE",
+      "author": "来源 AA",
       "video_id": "dibqSMHKzAI",
       "topics": [
         "creative",
@@ -133,7 +133,7 @@
     },
     {
       "id": "K-V0367",
-      "author": "Patrick O'Driscoll",
+      "author": "来源 BS",
       "video_id": "g8lSZJ-lixw",
       "topics": [
         "strategy",
@@ -154,7 +154,7 @@
     },
     {
       "id": "K-V0368",
-      "author": "Patrick O'Driscoll",
+      "author": "来源 BS",
       "video_id": "g8lSZJ-lixw",
       "topics": [
         "commerce"
@@ -174,7 +174,7 @@
     },
     {
       "id": "K-V0385",
-      "author": "William Kast",
+      "author": "来源 CA",
       "video_id": "w8omc0DEzXc",
       "topics": [
         "diagnosis"
@@ -194,7 +194,7 @@
     },
     {
       "id": "K-V0267",
-      "author": "Davie Fogarty",
+      "author": "来源 BT",
       "video_id": "h839wnSKZXs",
       "topics": [
         "diagnosis",
@@ -278,7 +278,7 @@
   "videos": {
     "0VrNNCDLWPc": {
       "video_id": "0VrNNCDLWPc",
-      "creator": "DAOJIE",
+      "creator": "来源 Y",
       "title": "不用再找爆品了！纯利 90%+、广告回报这么高的产品，只用做一次｜Claude + Meta 广告搞定选品（2026 实操）",
       "published_date": "2026-11-01",
       "url": "https://www.youtube.com/watch?v=0VrNNCDLWPc",
@@ -292,7 +292,7 @@
     },
     "Kvm_jGbTqBA": {
       "video_id": "Kvm_jGbTqBA",
-      "creator": "DAOJIE",
+      "creator": "来源 Z",
       "title": "Meta 偷偷改了广告测试方法，Flexible ads 用不了了，你应该这么做",
       "published_date": "2026-10-18",
       "url": "https://www.youtube.com/watch?v=Kvm_jGbTqBA",
@@ -303,7 +303,7 @@
     },
     "dibqSMHKzAI": {
       "video_id": "dibqSMHKzAI",
-      "creator": "DAOJIE",
+      "creator": "来源 AA",
       "title": "每14天测10条素材，Meta广告账户死得快10倍！- Meta广告Andromeda后最新的测试方法是...",
       "published_date": "2026-09-13",
       "url": "https://www.youtube.com/watch?v=dibqSMHKzAI",
@@ -317,7 +317,7 @@
     },
     "iqArxRXw3aI": {
       "video_id": "iqArxRXw3aI",
-      "creator": "DAOJIE",
+      "creator": "来源 AB",
       "title": "Meta广告Andromeda跑通了：Winning Ads已死！新打法80万美金实测ROAS 6.12（300账户验证）-2026年最新方法",
       "published_date": "2026-08-23",
       "url": "https://www.youtube.com/watch?v=iqArxRXw3aI",
@@ -328,7 +328,7 @@
     },
     "oXLPINOshqw": {
       "video_id": "oXLPINOshqw",
-      "creator": "DAOJIE",
+      "creator": "来源 AC",
       "title": "Meta Ads 仙女座算法已攻破啦！1000万+广告费测出有效打法：策略+执行+优化，今天演示公开【2026年最新教学】",
       "published_date": "2026-05-17",
       "url": "https://www.youtube.com/watch?v=oXLPINOshqw",
@@ -339,7 +339,7 @@
     },
     "Ud0NH-WE-fo": {
       "video_id": "Ud0NH-WE-fo",
-      "creator": "DAOJIE",
+      "creator": "来源 AD",
       "title": "2025年Meta广告投放全流程：账户设置、目标受众选择与素材制作详解【保姆级实操】",
       "published_date": "2025-04-27",
       "url": "https://www.youtube.com/watch?v=Ud0NH-WE-fo",
@@ -354,7 +354,7 @@
     },
     "BonSaf4QHMg": {
       "video_id": "BonSaf4QHMg",
-      "creator": "DAOJIE",
+      "creator": "来源 AE",
       "title": "这是第一次广告投放回报做到11倍！Facebook广告高广告投资回报2023年终极策略密码分享",
       "published_date": "2023-07-16",
       "url": "https://www.youtube.com/watch?v=BonSaf4QHMg",
@@ -365,7 +365,7 @@
     },
     "9mUwsvSK0NY": {
       "video_id": "9mUwsvSK0NY",
-      "creator": "Ben Heath",
+      "creator": "来源 AF",
       "title": "NEW Way To Test Facebook Ads!",
       "published_date": "2026-10-13",
       "url": "https://www.youtube.com/watch?v=9mUwsvSK0NY",
@@ -380,7 +380,7 @@
     },
     "S7K_RybaTmw": {
       "video_id": "S7K_RybaTmw",
-      "creator": "Ben Heath",
+      "creator": "来源 AG",
       "title": "The REAL Secret to Winning with Meta Ads",
       "published_date": "2026-11-11",
       "url": "https://www.youtube.com/watch?v=S7K_RybaTmw",
@@ -391,7 +391,7 @@
     },
     "3ReT1bzLFhU": {
       "video_id": "3ReT1bzLFhU",
-      "creator": "Ben Heath",
+      "creator": "来源 AH",
       "title": "What's happening to Facebook Ads right now?",
       "published_date": "2026-10-20",
       "url": "https://www.youtube.com/watch?v=3ReT1bzLFhU",
@@ -402,8 +402,8 @@
     },
     "oTWfDI_91Fs": {
       "video_id": "oTWfDI_91Fs",
-      "creator": "Ben Heath",
-      "title": "I paid Alex Hormozi $235,000 for his Facebook Ads Strategy",
+      "creator": "来源 AI",
+      "title": "公开协作案例中的 Facebook 广告策略",
       "published_date": "2026-09-23",
       "url": "https://www.youtube.com/watch?v=oTWfDI_91Fs",
       "original_status": "Catalog candidate; distinguish creator interpretation from underlying case facts",
@@ -413,7 +413,7 @@
     },
     "FyWyHJh_6Ng": {
       "video_id": "FyWyHJh_6Ng",
-      "creator": "Ben Heath",
+      "creator": "来源 AJ",
       "title": "The BEST Way To Scale Meta Ads (from $300M ad spend)",
       "published_date": "2026-05-19",
       "url": "https://www.youtube.com/watch?v=FyWyHJh_6Ng",
@@ -426,7 +426,7 @@
     },
     "13s-G9Uj51A": {
       "video_id": "13s-G9Uj51A",
-      "creator": "Ben Heath",
+      "creator": "来源 AK",
       "title": "The BEST Facebook Ad Campaign Structure for 2026",
       "published_date": "2026-02-17",
       "url": "https://www.youtube.com/watch?v=13s-G9Uj51A",
@@ -439,7 +439,7 @@
     },
     "W73EY1q7IsE": {
       "video_id": "W73EY1q7IsE",
-      "creator": "Dara Denney",
+      "creator": "来源 AL",
       "title": "Why Every AI Ad Looks the Same (how to fix)",
       "published_date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=W73EY1q7IsE",
@@ -454,7 +454,7 @@
     },
     "4wM-i1cxtAM": {
       "video_id": "4wM-i1cxtAM",
-      "creator": "Dara Denney",
+      "creator": "来源 AM",
       "title": "I Made 10,000 Ads, Here's What Works Right Now (in 2026)",
       "published_date": "2026-09-28",
       "url": "https://www.youtube.com/watch?v=4wM-i1cxtAM",
@@ -469,7 +469,7 @@
     },
     "p4yXXdnCgWg": {
       "video_id": "p4yXXdnCgWg",
-      "creator": "Dara Denney",
+      "creator": "来源 AN",
       "title": "The Easiest Way To Make Winning Meta Ads (in 2026)",
       "published_date": "2026-08-26",
       "url": "https://www.youtube.com/watch?v=p4yXXdnCgWg",
@@ -480,7 +480,7 @@
     },
     "KmbEjy0UBT8": {
       "video_id": "KmbEjy0UBT8",
-      "creator": "Dara Denney",
+      "creator": "来源 AO",
       "title": "I Ranked 51 Meta Ad Creative Types (Tier List)",
       "published_date": "2026-08-13",
       "url": "https://www.youtube.com/watch?v=KmbEjy0UBT8",
@@ -491,7 +491,7 @@
     },
     "yRgPbqywUJ8": {
       "video_id": "yRgPbqywUJ8",
-      "creator": "Dara Denney",
+      "creator": "来源 AP",
       "title": "How I Build an Elite Creative Strategy for a Brand in One Sitting",
       "published_date": "2026-07-25",
       "url": "https://www.youtube.com/watch?v=yRgPbqywUJ8",
@@ -504,7 +504,7 @@
     },
     "eFyvp0mu7UQ": {
       "video_id": "eFyvp0mu7UQ",
-      "creator": "Dara Denney",
+      "creator": "来源 AQ",
       "title": "The only 10 brands worth copying for creative strategy...",
       "published_date": "2026-05-28",
       "url": "https://www.youtube.com/watch?v=eFyvp0mu7UQ",
@@ -515,7 +515,7 @@
     },
     "CCsty8R0UaA": {
       "video_id": "CCsty8R0UaA",
-      "creator": "Dara Denney",
+      "creator": "来源 AR",
       "title": "How to Analyze Facebook Ads Data the Right Way (The 2026 Guide)",
       "published_date": "2025-01-16",
       "url": "https://www.youtube.com/watch?v=CCsty8R0UaA",

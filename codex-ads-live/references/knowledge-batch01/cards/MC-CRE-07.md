@@ -1,8 +1,8 @@
-# Motion：用广告组合与探索产能评价创意系统
+# 用广告组合与探索产能评价创意系统
 
-MC-CRE-07 · 2026-11-27.1
+MC-CRE-07 · 2026-11-29.1
 
-作者或归属 Motion (Creative Analytics)。来源 YT-cSm2NPvKLHo，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 O（YT-cSm2NPvKLHo）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -125,7 +125,7 @@ MC-CRE-07 · 2026-11-27.1
 [
   {
     "method_id": "MC-STR-01",
-    "difference": "V8 倾向让预算集中于顶尖素材，Motion 强调中等贡献者可能支撑探索。"
+    "difference": "来源 B 倾向让预算集中于顶尖素材，来源 O 强调中等贡献者可能支撑探索。"
   },
   {
     "method_id": "MC-CRE-03",

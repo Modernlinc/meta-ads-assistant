@@ -1,8 +1,8 @@
-# MikeMakesAds：从客户证据建立角度库与三类表达排期
+# 从客户证据建立角度库与三类表达排期
 
-MC-CRE-06 · 2026-11-27.1
+MC-CRE-06 · 2026-11-29.1
 
-作者或归属 MikeMakesAds。来源 YT-zv03UY4k5UE，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 X（YT-zv03UY4k5UE）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -120,7 +120,7 @@ MC-CRE-06 · 2026-11-27.1
 [
   {
     "method_id": "MC-CRE-02",
-    "difference": "此法生成表达候选；Sam 的方法随后比较画像方向的规模和经济性。"
+    "difference": "此法生成表达候选；来源 E 的方法随后比较画像方向的规模和经济性。"
   },
   {
     "method_id": "MC-CRE-04",

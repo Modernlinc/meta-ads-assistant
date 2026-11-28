@@ -1,8 +1,8 @@
 # 按经营日历校准归因目标
 
-MC-MEA-01 · 2026-11-27.1
+MC-MEA-01 · 2026-11-29.1
 
-作者或归属 启发：CTC / Jar Curry；字段及门槛为 MODERNLINC 设计。来源 YT-40ljbbRJm6M，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 A（YT-40ljbbRJm6M）。见[来源登记](../sources.json)。
 
 ## 原问题
 

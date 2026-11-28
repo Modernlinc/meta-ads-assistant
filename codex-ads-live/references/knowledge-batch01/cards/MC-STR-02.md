@@ -1,8 +1,8 @@
-# William Kast：主 Broad CBO 与业务条件驱动的例外分支
+# 主 Broad CBO 与业务条件驱动的例外分支
 
-MC-STR-02 · 2026-11-27.1
+MC-STR-02 · 2026-11-29.1
 
-作者或归属 William Kast。来源 YT-ATJcUcaAHIg，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 C（YT-ATJcUcaAHIg）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -119,11 +119,11 @@ MC-STR-02 · 2026-11-27.1
 [
   {
     "method_id": "MC-STR-03",
-    "difference": "Kast 让 CBO 决定测试分配，Mason 用独立 Ad Set 预算。"
+    "difference": "来源 C 让 CBO 决定测试分配，来源 W 用独立 Ad Set 预算。"
   },
   {
     "method_id": "MC-STR-05",
-    "difference": "Kast 保留条件性独立再营销，老吴更倾向合并后用分群报表观察。"
+    "difference": "来源 C 保留条件性独立再营销，来源 P更倾向合并后用分群报表观察。"
   }
 ]
 ```

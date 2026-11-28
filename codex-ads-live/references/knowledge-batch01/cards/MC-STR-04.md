@@ -1,8 +1,8 @@
-# Mason：按获胜素材用途分配 Broad、低 CPC、兴趣与价值优化扩量池
+# 按获胜素材用途分配 Broad、低 CPC、兴趣与价值优化扩量池
 
-MC-STR-04 · 2026-11-27.1
+MC-STR-04 · 2026-11-29.1
 
-作者或归属 Mason Littlejohn。来源 YT-w1JqdrQIYkA，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 W（YT-w1JqdrQIYkA）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -126,11 +126,11 @@ MC-STR-04 · 2026-11-27.1
 [
   {
     "method_id": "MC-STR-02",
-    "difference": "Kast 更倾向主 CBO，兴趣例外可用于新账户；Mason 将兴趣主要留给已证明素材。"
+    "difference": "来源 C 更倾向主 CBO，兴趣例外可用于新账户；来源 W 将兴趣主要留给已证明素材。"
   },
   {
     "method_id": "MC-STR-05",
-    "difference": "老吴以目标/产品/预算约束作为拆分理由，Mason 按流量功能拆池。"
+    "difference": "来源 P以目标/产品/预算约束作为拆分理由，来源 W 按流量功能拆池。"
   }
 ]
 ```

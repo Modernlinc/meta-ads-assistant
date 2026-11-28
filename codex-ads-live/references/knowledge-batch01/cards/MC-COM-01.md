@@ -1,8 +1,8 @@
 # 经营约束下的预算情景
 
-MC-COM-01 · 2026-11-27.1
+MC-COM-01 · 2026-11-29.1
 
-作者或归属 启发：UAG / CTC；卡片结构与决策门槛为 MODERNLINC 设计。来源 YT-DQw0EVlbjYE，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 F（YT-DQw0EVlbjYE）。见[来源登记](../sources.json)。
 
 ## 原问题
 

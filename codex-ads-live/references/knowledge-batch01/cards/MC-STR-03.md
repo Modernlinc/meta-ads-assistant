@@ -1,8 +1,8 @@
-# Mason：Broad ABO 测试、分阶段扩量与毕业资格
+# Broad ABO 测试、分阶段扩量与毕业资格
 
-MC-STR-03 · 2026-11-27.1
+MC-STR-03 · 2026-11-29.1
 
-作者或归属 Mason Littlejohn。来源 YT-w1JqdrQIYkA，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 W（YT-w1JqdrQIYkA）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -130,7 +130,7 @@ MC-STR-03 · 2026-11-27.1
   },
   {
     "method_id": "MC-CRE-03",
-    "difference": "Nikhil 强调一广告一组；Mason 允许同一测试一至四个变体，且有额外毕业标准。"
+    "difference": "来源 J 强调一广告一组；来源 W 允许同一测试一至四个变体，且有额外毕业标准。"
   }
 ]
 ```

@@ -1,8 +1,8 @@
-# Sarah Levinger：按客户心理任务审阅创意与补齐 Brief
+# 按客户心理任务审阅创意与补齐 Brief
 
-MC-CRE-05 · 2026-11-27.1
+MC-CRE-05 · 2026-11-29.1
 
-作者或归属 Sarah Levinger。来源 YT-po85BKDTG-Y，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 U（YT-po85BKDTG-Y）。见[来源登记](../sources.json)。
 
 ## 原问题
 

@@ -1,8 +1,8 @@
-# Nikhil：每广告独立 ABO 的创意探索与漏斗指标初筛
+# 每广告独立 ABO 的创意探索与漏斗指标初筛
 
-MC-CRE-03 · 2026-11-27.1
+MC-CRE-03 · 2026-11-29.1
 
-作者或归属 D2C Decoded By Nikhil。来源 YT-Qfv74ZtLa80，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 J（YT-Qfv74ZtLa80）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -133,7 +133,7 @@ MC-CRE-03 · 2026-11-27.1
 [
   {
     "method_id": "MC-CRE-08",
-    "difference": "Dara 以每周多创意 Ad Set 交给 CBO；Nikhil 给每条广告独立预算。"
+    "difference": "来源 I 以每周多创意 Ad Set 交给 CBO；来源 J 给每条广告独立预算。"
   },
   {
     "method_id": "MC-STR-01",

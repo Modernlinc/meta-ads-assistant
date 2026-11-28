@@ -1,8 +1,8 @@
 # 优化设置的多读数复核与回退候选
 
-MC-MEA-04 · 2026-11-27.1
+MC-MEA-04 · 2026-11-29.1
 
-作者或归属 启发：Scalability School / Brad；监测合同为 MODERNLINC 设计。来源 YT-o9jxZGLm3Qs，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 S（YT-o9jxZGLm3Qs）。见[来源登记](../sources.json)。
 
 ## 原问题
 

@@ -1,8 +1,8 @@
-# V8：单一宽泛投放单元与批量多样创意轮换
+# 单一宽泛投放单元与批量多样创意轮换
 
-MC-STR-01 · 2026-11-27.1
+MC-STR-01 · 2026-11-29.1
 
-作者或归属 V8 Media 访谈嘉宾及 Jandre de Beer。来源 YT-8Lipy8KEE0Q，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 B（YT-8Lipy8KEE0Q）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -115,11 +115,11 @@ MC-STR-01 · 2026-11-27.1
 [
   {
     "method_id": "MC-CRE-03",
-    "difference": "该方法主动分配单广告测试预算；V8 倾向信任现有分配并停低消耗。"
+    "difference": "该方法主动分配单广告测试预算；来源 B 倾向信任现有分配并停低消耗。"
   },
   {
     "method_id": "MC-CRE-07",
-    "difference": "Motion 保留中等消耗广告作为组合稳定者。"
+    "difference": "来源 O 保留中等消耗广告作为组合稳定者。"
   }
 ]
 ```

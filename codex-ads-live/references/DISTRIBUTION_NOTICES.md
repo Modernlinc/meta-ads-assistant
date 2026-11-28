@@ -20,4 +20,4 @@
 
 可选方法安装仅获取锁定的 Markdown 及各来源的 MIT 许可文件。工作区内保留校验后的 LICENSE 和产品生成的来源 NOTICE。方法锁和许可锁位于 `external-research-methods-lock.json` 与 `external-method-provenance.json`。随包的四项核心方法保留各自 LICENSE 与 NOTICE。方法仅安装锁内文件，未纳入的网页、跨目录指引和工具操作不能当作本地依赖。
 
-批次01保留方法卡的 MODERNLINC 整理归属及原始来源。官方适用条件、实践者经验、公开案例和工具分析文字分层标记。来源和许可说明见 [批次01 NOTICE](knowledge-batch01/NOTICE.md)。
+批次01方法卡署名 MODERNLINC，外部参考使用来源编号并保留可核的原始链接。官方适用条件、实践者经验、公开案例和工具分析文字分层标记。来源和许可说明见 [批次01 NOTICE](knowledge-batch01/NOTICE.md)。

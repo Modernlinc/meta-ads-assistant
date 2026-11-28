@@ -1,8 +1,8 @@
-# Sam Piliero：画像探索、有效方向迭代与自然内容转付费候选
+# 画像探索、有效方向迭代与自然内容转付费候选
 
-MC-CRE-02 · 2026-11-27.1
+MC-CRE-02 · 2026-11-29.1
 
-作者或归属 Sam Piliero（对 Hormozi 公开片段的归纳）。来源 YT-D-jpozVTfxQ，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 E（YT-D-jpozVTfxQ）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -120,7 +120,7 @@ MC-CRE-02 · 2026-11-27.1
 [
   {
     "method_id": "MC-CRE-06",
-    "difference": "Sam 讨论画像/概念的扩量组合；Mike 主要解决角度库与表达生产，两个“角度”口径需标明。"
+    "difference": "来源 E 讨论画像/概念的扩量组合；来源 X 主要解决角度库与表达生产，两个“角度”口径需标明。"
   },
   {
     "method_id": "MC-STR-01",
@@ -134,7 +134,7 @@ MC-CRE-02 · 2026-11-27.1
 ```json
 {
   "basis": "已审阅实践者字幕；非官方规则或独立效果验证",
-  "scope": "公开二次讲解和假设数值；不能扩展成 Hormozi 的全部方法或已核实认可。",
+  "scope": "公开二次讲解和假设数值；不能扩展成 被引用者的全部方法或已核实认可。",
   "raw_account_data_available": false,
   "independent_effect_validation": false
 }

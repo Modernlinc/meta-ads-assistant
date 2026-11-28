@@ -1,8 +1,8 @@
 # 经营瓶颈的证据分层诊断
 
-MC-MEA-05 · 2026-11-27.1
+MC-MEA-05 · 2026-11-29.1
 
-作者或归属 启发：CTC Ecommerce Diagnostic Toolkit；本卡不复制或反推 GQ 公式。来源 YT-FBkEBZBAT3o，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 G（YT-FBkEBZBAT3o）。见[来源登记](../sources.json)。
 
 ## 原问题
 

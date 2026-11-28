@@ -1,6 +1,6 @@
 {
   "schema": "batch01-kb-sources-v1",
-  "version": "2026-11-27.1",
+  "version": "2026-11-29.1",
   "sources": {
     "OFF-20261127-01": {
       "creator_channel": "Meta for Developers",
@@ -718,7 +718,7 @@
       }
     },
     "YT-40ljbbRJm6M": {
-      "creator_channel": "Common Thread Collective",
+      "creator_channel": "来源 A",
       "title": "Use Incrementality to Set Your 2027 Ad Budget | A $52M Ecommerce Case Study",
       "url": "https://www.youtube.com/watch?v=40ljbbRJm6M",
       "published_at": "2026-11-24T16:59:08Z",
@@ -728,7 +728,7 @@
       "source_note_sha256": "0d613197a7c19d98b6dc6d9b3799be7bfcadae1e249ad1216ca1f8ee6c585aba"
     },
     "YT-8Lipy8KEE0Q": {
-      "creator_channel": "Jandre de Beer - How to Build a Top 1% Business",
+      "creator_channel": "来源 B",
       "title": "Meta Ads Andromeda Best Practices for 2026",
       "url": "https://www.youtube.com/watch?v=8Lipy8KEE0Q",
       "published_at": "2026-01-07T11:31:36Z",
@@ -738,7 +738,7 @@
       "source_note_sha256": "15e505f44e75ac0d6c0e527ded90317a916309abc44fdb466780d406e92071ac"
     },
     "YT-ATJcUcaAHIg": {
-      "creator_channel": "William Kast",
+      "creator_channel": "来源 C",
       "title": "BEST Facebook Ads Campaign Structure For Fast Scaling In 2026",
       "url": "https://www.youtube.com/watch?v=ATJcUcaAHIg",
       "published_at": "2026-02-03T17:00:21Z",
@@ -748,7 +748,7 @@
       "source_note_sha256": "bb0b72899e277cdd26f42d089f70048d9857d943cc22943c48f2607e7a157c54"
     },
     "YT-BEwgfL-jCSM": {
-      "creator_channel": "Markifact",
+      "creator_channel": "来源 D",
       "title": "Bulk Upload Meta Ads Creatives in Minutes (No Manual Uploading)",
       "url": "https://www.youtube.com/watch?v=BEwgfL-jCSM",
       "published_at": "2025-12-09T06:18:53Z",
@@ -758,8 +758,8 @@
       "source_note_sha256": "d6c483fbef739b06b57f464c5ad402718b032d75dd9011a692a460dccd055b8b"
     },
     "YT-D-jpozVTfxQ": {
-      "creator_channel": "Sam Piliero",
-      "title": "Alex Hormozi's Facebook Ads Strategy for 2026",
+      "creator_channel": "来源 E",
+      "title": "2026 年 Facebook 广告策略案例解读",
       "url": "https://www.youtube.com/watch?v=D-jpozVTfxQ",
       "published_at": "2026-06-01T19:39:49Z",
       "review_status": "EXTRACTED",
@@ -768,8 +768,8 @@
       "source_note_sha256": "379c3a1c0ce62e28ea2bdece3ed8c812127b0565d390b940ba35ee20ca3e5c1a"
     },
     "YT-DQw0EVlbjYE": {
-      "creator_channel": "Common Thread Collective",
-      "title": "How a CTC Client Unlocked 40% YoY Growth",
+      "creator_channel": "来源 F",
+      "title": "电商客户同比增长案例",
       "url": "https://www.youtube.com/watch?v=DQw0EVlbjYE",
       "published_at": "2025-09-16T16:59:28Z",
       "review_status": "EXTRACTED",
@@ -778,7 +778,7 @@
       "source_note_sha256": "e43603760d9e046cdedec84af79b28ead6dead176054785c57241f89f468f9fa"
     },
     "YT-FBkEBZBAT3o": {
-      "creator_channel": "Common Thread Collective",
+      "creator_channel": "来源 G",
       "title": "Ecommerce Diagnostic Toolkit Overview",
       "url": "https://www.youtube.com/watch?v=FBkEBZBAT3o",
       "published_at": "2023-04-26T18:31:55Z",
@@ -788,8 +788,8 @@
       "source_note_sha256": "594aff921273166f8fdd879c73e8260f8fd5dd449177ab5221b8574e60b16b48"
     },
     "YT-OvjGs5AwzwQ": {
-      "creator_channel": "Honest Ecommerce",
-      "title": "From Zero Experience to Ecommerce Success | Johnny Person | Aug11 Co",
+      "creator_channel": "来源 H",
+      "title": "电商品牌从起步到经营增长的访谈",
       "url": "https://www.youtube.com/watch?v=OvjGs5AwzwQ",
       "published_at": "2025-03-03T13:00:29Z",
       "review_status": "EXTRACTED",
@@ -798,7 +798,7 @@
       "source_note_sha256": "1634c230c9216059f2c8af03fee520aa5e0c357e7731ab76d6bc19fa97a28de5"
     },
     "YT-PVoC7H44A5w": {
-      "creator_channel": "Dara Denney",
+      "creator_channel": "来源 I",
       "title": "How I test FB ads creatives with a small budget",
       "url": "https://www.youtube.com/watch?v=PVoC7H44A5w",
       "published_at": "2025-08-11T19:32:55Z",
@@ -808,7 +808,7 @@
       "source_note_sha256": "d1bfbf28f3ca10c20e2d267d117b85561e74c69bbe26ba67ea49591b5b0093b5"
     },
     "YT-Qfv74ZtLa80": {
-      "creator_channel": "D2C Decoded By Nikhil",
+      "creator_channel": "来源 J",
       "title": "Meta Ads Creative Testing Mistakes Killing Your ROAS",
       "url": "https://www.youtube.com/watch?v=Qfv74ZtLa80",
       "published_at": "2026-02-17T14:30:00Z",
@@ -818,7 +818,7 @@
       "source_note_sha256": "7f0b6c2ffa15a82a90b1e9120316a3dc058c0d3e954e79a74027f497a2f9df2a"
     },
     "YT-T79aTlddlyg": {
-      "creator_channel": "Oliver Ibrahim | AI & Marketing",
+      "creator_channel": "来源 K",
       "title": "Claude Automated My Meta Ads (Full Setup)",
       "url": "https://www.youtube.com/watch?v=T79aTlddlyg",
       "published_at": "2026-05-05T13:01:08Z",
@@ -828,7 +828,7 @@
       "source_note_sha256": "ec9913df7ffa7f504f683e8be7e92de20e86d63f9e589b06f35288d1bf53995b"
     },
     "YT-XhMbeN7cH34": {
-      "creator_channel": "Recast",
+      "creator_channel": "来源 L",
       "title": "Incrementality Testing: How to Actually Measure Marketing Effectiveness (2026)",
       "url": "https://www.youtube.com/watch?v=XhMbeN7cH34",
       "published_at": "2026-05-12T14:38:30Z",
@@ -838,7 +838,7 @@
       "source_note_sha256": "ddcd6313e04687f974477e7469a83f9fb3eddf62c9ab2817fa7128c9912362d9"
     },
     "YT-_-y0NZ30VKE": {
-      "creator_channel": "Jared Robinson",
+      "creator_channel": "来源 M",
       "title": "Copy This Facebook Ads Strategy, It'll Blow Up Your Business (Post-Andromeda)",
       "url": "https://www.youtube.com/watch?v=_-y0NZ30VKE",
       "published_at": "2025-10-28T19:30:07Z",
@@ -848,7 +848,7 @@
       "source_note_sha256": "078114c5c4f8b7c5e272e01b5e80789c3aff690e02fab8e6f1225f5a5c966c08"
     },
     "YT-aR1yByVO3ac": {
-      "creator_channel": "Common Thread Collective",
+      "creator_channel": "来源 N",
       "title": "Meta's New Setting Beat Our Old Campaign by 18%",
       "url": "https://www.youtube.com/watch?v=aR1yByVO3ac",
       "published_at": "2025-06-19T14:40:24Z",
@@ -858,7 +858,7 @@
       "source_note_sha256": "1bccc2cb1597dbadf191a461852787e90b9691f870255a18df2a289d72c98dd0"
     },
     "YT-cSm2NPvKLHo": {
-      "creator_channel": "Motion (Creative Analytics) ",
+      "creator_channel": "来源 O",
       "title": "We Analyzed 5000+ Meta Ads: The 2026 Creative Benchmarks Report",
       "url": "https://www.youtube.com/watch?v=cSm2NPvKLHo",
       "published_at": "2026-03-09T20:06:09Z",
@@ -868,7 +868,7 @@
       "source_note_sha256": "d842e5954137e79987413e736b96f1b1bfe3267a02e23ce97142e748af705621"
     },
     "YT-mOdMt6SjMQw": {
-      "creator_channel": "咔咔的老吴",
+      "creator_channel": "来源 P",
       "title": "Meta再营销广告已死？2026年Meta广告架构大变革 ｜ Meta广告 Facebook广告 FB广告 #Meta广告 #Facebook广告 #FB广告",
       "url": "https://www.youtube.com/watch?v=mOdMt6SjMQw",
       "published_at": "2026-03-24T03:02:00Z",
@@ -878,7 +878,7 @@
       "source_note_sha256": "e544446525b569c4d0532f665e7cda8608e26405c3fe7d9f754deb978e49c1c4"
     },
     "YT-nVfpE5YnMtU": {
-      "creator_channel": "TrackingFixes | Infrastructure Engineering",
+      "creator_channel": "来源 Q",
       "title": "Shopify Meta CAPI Fix: Achieving 100% Deduplication & 8.x+ Match Scores",
       "url": "https://www.youtube.com/watch?v=nVfpE5YnMtU",
       "published_at": "2026-01-28T22:30:21Z",
@@ -888,7 +888,7 @@
       "source_note_sha256": "c7eaadf90845ecc4c9904de6856a9312ead18c7c90d5ce4a30067c475ac24c93"
     },
     "YT-ngRxcBVBjHs": {
-      "creator_channel": "Gui Costa",
+      "creator_channel": "来源 R",
       "title": "I Built an AI Media Buyer in Slack (Full Breakdown)",
       "url": "https://www.youtube.com/watch?v=ngRxcBVBjHs",
       "published_at": "2026-10-19T14:02:51Z",
@@ -898,7 +898,7 @@
       "source_note_sha256": "ad3f2619ebc1ff38cca565d169ce8f792593274557b6a324367751eebce3b62e"
     },
     "YT-o9jxZGLm3Qs": {
-      "creator_channel": "Scalability School",
+      "creator_channel": "来源 S",
       "title": "We Tested Meta's Incremental Attribution on $200K/Month: Here's Why We Turned It Off.",
       "url": "https://www.youtube.com/watch?v=o9jxZGLm3Qs",
       "published_at": "2026-07-02T08:00:10Z",
@@ -908,7 +908,7 @@
       "source_note_sha256": "1157e1838bc1fff2abab4aa5d2ebe9596ff590792eebd9d80845575efd1cc408"
     },
     "YT-onFwSud9C2Y": {
-      "creator_channel": "Ben Heath",
+      "creator_channel": "来源 T",
       "title": "The NEW WAY To Test Facebook Ads (Post Andromeda)",
       "url": "https://www.youtube.com/watch?v=onFwSud9C2Y",
       "published_at": "2026-02-10T12:01:27Z",
@@ -918,7 +918,7 @@
       "source_note_sha256": "4a70c12484296a5ee37f46bf1410c15e83cc50501f338b00c666eb2c55a38245"
     },
     "YT-po85BKDTG-Y": {
-      "creator_channel": "Sarah Levinger",
+      "creator_channel": "来源 U",
       "title": "The NEW Meta Ad Creative Strategy in 2026 (Post Andromeda)",
       "url": "https://www.youtube.com/watch?v=po85BKDTG-Y",
       "published_at": "2026-04-23T13:01:36Z",
@@ -928,7 +928,7 @@
       "source_note_sha256": "5402cb5418acdc3aa41a7773c3cf84b937ad2916c7039fe8f2bdfafb20b12165"
     },
     "YT-rRaXstLeHjY": {
-      "creator_channel": "Jamie Stenton - Digital Marketing Expert",
+      "creator_channel": "来源 V",
       "title": "How to Test Your Meta Pixel Events (Fix Broken Facebook Tracking)",
       "url": "https://www.youtube.com/watch?v=rRaXstLeHjY",
       "published_at": "2026-03-11T11:01:28Z",
@@ -938,7 +938,7 @@
       "source_note_sha256": "8c54f83cbdea19823e4d2bb0a8510e923a7a0d53fd060de315dc1b482d816084"
     },
     "YT-w1JqdrQIYkA": {
-      "creator_channel": "Mason Littlejohn",
+      "creator_channel": "来源 W",
       "title": "$1.8B Media Buyer Breaks Down Full Meta Ads Strategy",
       "url": "https://www.youtube.com/watch?v=w1JqdrQIYkA",
       "published_at": "2026-03-28T16:35:25Z",
@@ -948,7 +948,7 @@
       "source_note_sha256": "a6e3597dcea775416beffa0f17b3fe2a5de9e60f370ec671adf8c8f00e69e0e0"
     },
     "YT-zv03UY4k5UE": {
-      "creator_channel": "MikeMakesAds",
+      "creator_channel": "来源 X",
       "title": "How to Generate 30 Winning Ad Angles in 1 Hour (2026)",
       "url": "https://www.youtube.com/watch?v=zv03UY4k5UE",
       "published_at": "2026-01-14T11:01:52Z",

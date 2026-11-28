@@ -1,8 +1,8 @@
 # 按业务动作核查浏览器事件，并独立保留服务器验收状态
 
-MC-TRK-01 · 2026-11-27.1
+MC-TRK-01 · 2026-11-29.1
 
-作者或归属 Jamie Stenton（浏览器测试流程）；MODERNLINC补充独立服务器验收边界。来源 YT-rRaXstLeHjY，OFF-20261127-01，OFF-20261127-03，OFF-20261127-04，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 V（YT-rRaXstLeHjY）、OFF-20261127-01、OFF-20261127-03、OFF-20261127-04。见[来源登记](../sources.json)。
 
 ## 原问题
 

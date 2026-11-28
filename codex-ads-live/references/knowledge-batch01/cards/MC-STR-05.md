@@ -1,8 +1,8 @@
-# 咔咔的老吴：合并投放、分群观察与三类业务拆分例外
+# 合并投放、分群观察与三类业务拆分例外
 
-MC-STR-05 · 2026-11-27.1
+MC-STR-05 · 2026-11-29.1
 
-作者或归属 咔咔的老吴。来源 YT-mOdMt6SjMQw，见 [来源登记](../sources.json)。
+整理与归属 MODERNLINC。参考资料 来源 P（YT-mOdMt6SjMQw）。见[来源登记](../sources.json)。
 
 ## 原问题
 
@@ -118,7 +118,7 @@ MC-STR-05 · 2026-11-27.1
   },
   {
     "method_id": "MC-STR-04",
-    "difference": "Mason 按流量用途拆 Campaign，不仅按目标和产品拆分。"
+    "difference": "来源 W 按流量用途拆 Campaign，不仅按目标和产品拆分。"
   }
 ]
 ```
